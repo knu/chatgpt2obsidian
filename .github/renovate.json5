@@ -46,13 +46,15 @@
       "matchDatasources": ["docker"],
       "matchPackageNames": ["rubylang/ruby"],
       "groupName": "Ruby Docker image",
+      "minimumReleaseAge": "3 days",
       "schedule": [
         "before 4am on monday",
       ],
     },
     {
-      "matchDatasources": ["github-actions"],
+      "matchManagers": ["github-actions"],
       "groupName": "GitHub Actions",
+      "minimumReleaseAge": "3 days",
       "schedule": [
         "before 4am on monday",
       ],
