@@ -7,7 +7,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
     '.github/workflows/ci.yml':
         - 'actions/checkout@v7.0.1'
-        - 'ruby/setup-ruby@v1.338.0'
+        - 'ruby/setup-ruby@v1.345.0'
     '.github/workflows/docker.yml':
         - 'actions/checkout@v7'
         - 'docker/build-push-action@v7'
@@ -45,8 +45,8 @@ dependencies:
         commit: 'sha1-f87e5991a6d7451dcb8d9637bfbc97413f497069'
         owner_id: 5429470
         repo_id: 288485773
-    'ruby/setup-ruby@v1.338.0':
-        ref: 'v1.338.0'
-        commit: 'sha1-b3aaceaef7e0ee231b499e7b5f49c03fc1d32199'
+    'ruby/setup-ruby@v1.345.0':
+        ref: 'v1.345.0'
+        commit: 'sha1-145243922b4465b78e04dd66294782c7de45901f'
         owner_id: 210414
         repo_id: 231208785
