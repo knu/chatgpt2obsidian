@@ -12,7 +12,6 @@
   ],
   "assignees": ["@knu"],
   "reviewers": ["@knu"],
-  "prHourlyLimit": 2,
   "semanticCommits": "enabled",
   "dockerfile": {
     "enabled": true,
